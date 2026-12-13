@@ -18,7 +18,7 @@ namespace EmployeeManagementSystem.Models
         public string Email { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Department is required")]
-        public int DepartmentId { get; set; } = 1;
+        public int DepartmentId { get; set; }
 
         [Range(0, 9999999, ErrorMessage = "Please enter a valid salary")]
         public decimal Salary { get; set; }

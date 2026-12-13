@@ -31,9 +31,9 @@
                 <td>@item.Salary.ToString("C")</td>
                 <td>@item.JoiningDate.ToString("yyyy-MM-dd")</td>
                 <td>
-                    <a asp-action="Edit" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-warning">Edit</a>
-                    <a asp-action="Details" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-info">Details</a>
-                    <a asp-action="Delete" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-danger">Delete</a>
+                    <a asp-action="EditEmployee" asp-route-employeeId="@item.EmployeeId" class="btn btn-sm btn-warning">Edit</a>
+                    <a asp-action="DetailEmployee" asp-route-employeeId="@item.EmployeeId" class="btn btn-sm btn-info">Details</a>
+                    <a asp-action="DeleteEmployee" asp-route-employeeId="@item.EmployeeId" class="btn btn-sm btn-danger">Delete</a>
                 </td>
             </tr>
         }
