@@ -2,6 +2,7 @@
 
 @{
     ViewData["Title"] = "Employee Directory";
+    var departments = ViewBag.Departments as List<Department> ?? new List<Department>();
 }
 
 <h1>Employee List</h1>
@@ -27,7 +28,7 @@
                 <td>@item.FirstName</td>
                 <td>@item.LastName</td>
                 <td>@item.Email</td>
-                <td>@item.DepartmentId</td>
+                <td>@(departments.FirstOrDefault(d => d.DepartmentId == item.DepartmentId)?.DepartmentName ?? item.DepartmentId.ToString())</td>
                 <td>NPR. @item.Salary</td>
                 <td>@item.JoiningDate.ToString("yyyy-MM-dd")</td>
                 <td>

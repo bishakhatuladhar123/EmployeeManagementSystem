@@ -28,10 +28,14 @@
             <span asp-validation-for="Email" class="text-danger"></span>
         </div>
         <div class="col-md-6">
-            <label asp-for="DepartmentId" class="form-label fw-bold"></label>
-            <input asp-for="DepartmentId" class="form-control" placeholder="e.g. IT, Finance" />
+            <label asp-for="DepartmentId" class="form-label fw-bold">Department</label>
+            <select asp-for="DepartmentId"
+                    asp-items="@((IEnumerable<SelectListItem>)ViewBag.Departments)"
+                    class="form-select">
+                <option value="">-- Select Department --</option>
+            </select>
             <span asp-validation-for="DepartmentId" class="text-danger"></span>
-        </div>
+        </div>        
     </div>
 
     <div class="row mb-3">
